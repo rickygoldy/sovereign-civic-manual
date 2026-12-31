@@ -1,9 +1,9 @@
 # Volume 3: Character Forensics, Boundaries & Life-Stage Stewardship
 
-**The Sovereign Human & Civic Operating Manual — Series I, Volume 3 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series I, Volume 3 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 3 Completes Series I:**\
+> **Why Volume 3 Completes Series I:**
 > Even the cleanest laws and healthiest finances cannot protect your peace if destructive, manipulative, or bad-faith individuals are allowed unrestricted access to your home, workplace, or community. Destructive people appear in every country, class, and generation. This volume gives you the tools to **spot them early, contain them cleanly, and steer your life from birth to passing with clarity and dignity**.
 
 > **How to Use This Volume (3-Speed Architecture)**
