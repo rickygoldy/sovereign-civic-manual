@@ -41,16 +41,8 @@
       align-items: center;
       gap: 0.75rem;
     }
-    header h1 {
-      margin: 0;
-      font-size: 1.35rem;
-      letter-spacing: -0.01em;
-    }
-    header p {
-      margin: 0.25rem 0 0;
-      font-size: 0.9rem;
-      opacity: 0.9;
-    }
+    header h1 { margin: 0; font-size: 1.35rem; letter-spacing: -0.01em; }
+    header p { margin: 0.25rem 0 0; font-size: 0.9rem; opacity: 0.9; }
     .badge {
       background: rgba(255,255,255,0.16);
       padding: 0.3rem 0.65rem;
@@ -87,15 +79,8 @@
       transition: all 0.15s ease;
     }
     .tab-btn:hover { color: var(--primary); background: #eef4f6; }
-    .tab-btn.active {
-      background: var(--primary);
-      color: #fff;
-    }
-    main {
-      max-width: 960px;
-      margin: 1.5rem auto 3rem;
-      padding: 0 1rem;
-    }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+    main { max-width: 960px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
     .panel { display: none; }
     .panel.active { display: block; }
     .card {
@@ -106,38 +91,27 @@
       margin-bottom: 1.25rem;
       box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
-    h2 {
-      margin: 0 0 0.4rem;
-      font-size: 1.25rem;
+    h2 { margin: 0 0 0.4rem; font-size: 1.25rem; color: var(--primary-dark); }
+    h3 { margin: 1rem 0 0.5rem; font-size: 1.02rem; color: var(--primary); }
+    .sub { color: var(--muted); font-size: 0.92rem; margin: 0 0 1rem; }
+    details.help-box {
+      background: #f1f6f8;
+      border: 1px solid #cfe0e6;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.88rem;
+    }
+    details.help-box summary {
+      cursor: pointer;
+      font-weight: 700;
       color: var(--primary-dark);
     }
-    h3 {
-      margin: 1rem 0 0.5rem;
-      font-size: 1.02rem;
-      color: var(--primary);
-    }
-    .sub {
-      color: var(--muted);
-      font-size: 0.92rem;
-      margin: 0 0 1rem;
-    }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 0.9rem;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 0.85rem;
-    }
-    label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 0.3rem;
-      color: var(--text);
-    }
+    details.help-box ul { margin: 0.5rem 0 0.2rem; padding-left: 1.2rem; }
+    details.help-box li { margin-bottom: 0.3rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0.9rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.85rem; }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--text); }
     input[type="text"], input[type="number"], input[type="date"], select, textarea {
       width: 100%;
       padding: 0.58rem 0.7rem;
@@ -164,17 +138,9 @@
       cursor: pointer;
     }
     .btn:hover { background: var(--primary-dark); }
-    .btn-secondary {
-      background: #e2e8f0;
-      color: var(--text);
-    }
+    .btn-secondary { background: #e2e8f0; color: var(--text); }
     .btn-secondary:hover { background: #cbd5e1; }
-    .btn-danger {
-      background: #fee2e2;
-      color: var(--danger);
-      padding: 0.4rem 0.7rem;
-      font-size: 0.82rem;
-    }
+    .btn-danger { background: #fee2e2; color: var(--danger); padding: 0.4rem 0.7rem; font-size: 0.82rem; }
     .btn-danger:hover { background: #fecaca; }
     .check-row {
       display: flex;
@@ -188,13 +154,7 @@
       background: #fcfdfe;
     }
     .check-row:hover { border-color: var(--primary); }
-    .check-row input {
-      margin-top: 0.25rem;
-      width: 18px;
-      height: 18px;
-      accent-color: var(--primary);
-      flex-shrink: 0;
-    }
+    .check-row input { margin-top: 0.25rem; width: 18px; height: 18px; accent-color: var(--primary); flex-shrink: 0; }
     .check-title { font-weight: 600; font-size: 0.95rem; }
     .check-desc { font-size: 0.84rem; color: var(--muted); }
     .result-box {
@@ -215,17 +175,8 @@
     }
     .stat-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; text-transform: uppercase; }
     .stat-val { font-size: 1.35rem; font-weight: 700; color: var(--primary-dark); margin-top: 0.2rem; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 0.75rem;
-      font-size: 0.9rem;
-    }
-    th, td {
-      text-align: left;
-      padding: 0.6rem 0.55rem;
-      border-bottom: 1px solid var(--border);
-    }
+    table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 0.6rem 0.55rem; border-bottom: 1px solid var(--border); }
     th { background: #f1f5f9; font-weight: 600; font-size: 0.83rem; color: var(--muted); text-transform: uppercase; }
     pre.letter-out {
       white-space: pre-wrap;
@@ -238,11 +189,7 @@
       line-height: 1.55;
       margin: 0.75rem 0;
     }
-    .field-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-      gap: 1rem;
-    }
+    .field-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 1rem; }
     .field-card {
       border: 2px solid var(--primary);
       border-radius: 8px;
@@ -257,11 +204,7 @@
       color: var(--primary-dark);
       font-size: 1rem;
     }
-    .field-card ol, .field-card ul {
-      margin: 0.35rem 0 0;
-      padding-left: 1.2rem;
-      font-size: 0.88rem;
-    }
+    .field-card ol, .field-card ul { margin: 0.35rem 0 0; padding-left: 1.2rem; font-size: 0.88rem; }
     .field-card li { margin-bottom: 0.3rem; }
     footer {
       text-align: center;
@@ -374,11 +317,31 @@
   <section id="panel-finance" class="panel">
     <div class="card">
       <h2>Part A: Bare-Minimum Monthly Number (BMMN) &amp; Buffer Targets (Volume 2)</h2>
-      <p class="sub">Enter only true survival expenses (no luxuries or non-essentials) in your local currency.</p>
+      <p class="sub">Pick your currency first, then enter only true monthly survival expenses (no luxuries or non-essentials).</p>
+
+      <details class="help-box">
+        <summary>First-Time User Guide: What do these terms mean?</summary>
+        <ul>
+          <li><strong>BMMN (Bare-Minimum Monthly Number):</strong> The exact amount you need to survive 30 days if your income stopped tomorrow.</li>
+          <li><strong>Tier 2A (1-Month Floor):</strong> Your first emergency cash target so you never have to borrow at high interest for a surprise bill.</li>
+          <li><strong>Tier 2B (6-Month Sovereignty):</strong> Six months of BMMN in liquid cash—gives you the power to walk away from an abusive boss or bad deal.</li>
+          <li><strong>APR (%):</strong> Annual Percentage Rate—the yearly interest rate charged on a loan or credit card.</li>
+          <li><strong>Rule of 72:</strong> Divide 72 by your APR to see roughly how many years it takes for unpaid debt to double.</li>
+          <li><strong>Avalanche vs. Snowball:</strong> Both pay the minimum on every debt and roll freed payments forward. <em>Avalanche</em> attacks the highest interest rate first (saves the most money); <em>Snowball</em> attacks the smallest balance first (gives the fastest mental win).</li>
+        </ul>
+      </details>
+
       <div class="grid-3">
         <div>
-          <label>Currency Symbol</label>
-          <input type="text" id="cur" value="$" maxlength="5" oninput="calcBMMN(); calcDebts();">
+          <label>Select Currency</label>
+          <select id="cur-select" onchange="syncCurrency()">
+            <option value="₹">₹ (INR — Indian Rupee)</option>
+            <option value="$" selected>$ (USD — US Dollar)</option>
+            <option value="€">€ (EUR — Euro)</option>
+            <option value="£">£ (GBP — British Pound)</option>
+            <option value="custom">Other (Type Custom Symbol)</option>
+          </select>
+          <input type="text" id="cur-custom" value="" maxlength="5" placeholder="e.g., R$, ¥, ₦" style="display:none;margin-top:0.4rem;" oninput="calcBMMN(); calcDebts();">
         </div>
         <div>
           <label>Housing (Rent / Essential EMI)</label>
@@ -419,12 +382,12 @@
     </div>
 
     <div class="card">
-      <h2>Part B: Toxic Debt Avalanche vs. Minimum-Only Simulator</h2>
-      <p class="sub">Add your debts below. The Avalanche method pays minimums on all debts and throws 100% of extra surplus at the <strong>highest APR first</strong>.</p>
+      <h2>Part B: Toxic Debt Payoff Simulator</h2>
+      <p class="sub">Replace the sample debts below with your own numbers. The simulator calculates month-by-month compounding interest automatically.</p>
 
       <div class="grid-2" style="margin-bottom:0.8rem;">
         <div>
-          <label>Extra Monthly Surplus Directed to Debt</label>
+          <label>Extra Monthly Surplus Directed to Debt (<span class="cur-lbl">$</span>)</label>
           <input type="number" id="extra-pay" value="200" min="0" oninput="calcDebts()">
         </div>
         <div>
@@ -441,9 +404,9 @@
           <thead>
             <tr>
               <th>Debt Name</th>
-              <th>Balance</th>
+              <th>Balance (<span class="cur-lbl">$</span>)</th>
               <th>APR (%)</th>
-              <th>Min Monthly Payment</th>
+              <th>Min Monthly Payment (<span class="cur-lbl">$</span>)</th>
               <th>Rule of 72 (Doubles In)</th>
               <th></th>
             </tr>
@@ -634,10 +597,22 @@
     scoreDecoder();
   }
 
-  // --- 2. BMMN & DEBT CALCULATOR ---
+  // --- 2. CURRENCY, BMMN & DEBT CALCULATOR ---
+  function getCurrency() {
+    const sel = document.getElementById('cur-select').value;
+    if (sel === 'custom') return document.getElementById('cur-custom').value || '$';
+    return sel;
+  }
+  function syncCurrency() {
+    const sel = document.getElementById('cur-select').value;
+    document.getElementById('cur-custom').style.display = sel === 'custom' ? 'block' : 'none';
+    const c = getCurrency();
+    document.querySelectorAll('.cur-lbl').forEach(el => el.textContent = c);
+    calcBMMN();
+    calcDebts();
+  }
   function fmt(n) {
-    const c = document.getElementById('cur').value || '$';
-    return c + Math.round(n).toLocaleString();
+    return getCurrency() + Math.round(n).toLocaleString();
   }
   function calcBMMN() {
     const ids = ['exp-housing', 'exp-food', 'exp-util', 'exp-trans', 'exp-health'];
@@ -689,16 +664,14 @@
     const maxMonths = 600;
     while (items.some(d => d.bal > 0.01) && months < maxMonths) {
       months++;
-      // Sort active debts by strategy
       const active = items.filter(d => d.bal > 0.01);
       if (mode === 'avalanche') active.sort((a, b) => b.apr - a.apr);
       else active.sort((a, b) => a.bal - b.bal);
 
       let pool = extraMonthly;
-      // Accrue monthly interest and pay minimums
       for (const d of items) {
         if (d.bal <= 0.01) {
-          pool += d.min; // roll freed minimums forward
+          pool += d.min;
           continue;
         }
         const mInt = d.bal * (d.apr / 100 / 12);
@@ -711,7 +684,6 @@
           order.push(`${d.name} (Month ${months})`);
         }
       }
-      // Apply surplus pool to target debt(s)
       for (const d of active) {
         if (pool <= 0.01) break;
         if (d.bal <= 0.01) continue;
@@ -795,7 +767,7 @@
   }
 
   // Initialize
-  calcBMMN();
+  syncCurrency();
   renderDebts();
   calcDebts();
   buildRTI();
