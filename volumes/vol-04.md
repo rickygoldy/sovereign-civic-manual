@@ -1,9 +1,9 @@
 # Volume 4: Citizen Auditing & Legal Leverage
 
-**The Sovereign Human & Civic Operating Manual — Series II, Volume 4 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series II, Volume 4 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 4 Launches Series II:**\
+> **Why Volume 4 Launches Series II:**
 > Global corruption and entrenched capture survive locally because officials and contractors assume ordinary citizens are too disorganized, impatient, or legally illiterate to check the paperwork. You do not need to fix an entire national government to build real civic power—you start by auditing **one** local contract, road, school, or budget line with calm, undeniable paper evidence.
 
 > **How to Use This Volume (3-Speed Architecture)**
