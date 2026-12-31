@@ -26,3 +26,4 @@
   * [Pocket Field Cards](field-cards/README.md)
   * [Reusable Templates](templates/README.md)
   * [Global Translations](translations/README.md)
+  * [Interactive Offline Toolkit](toolkit.html ':ignore')
