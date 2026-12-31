@@ -23,7 +23,8 @@
   * [Vol 12: Failure Modes & Red-Teaming](volumes/vol-12.md)
 
 * **Tools & Resources**
-  * [Pocket Field Cards](field-cards/README.md)
-  * [Reusable Templates](templates/README.md)
-  * [Global Translations](translations/README.md)
   * [Interactive Offline Toolkit](toolkit.html ':ignore')
+  * [Pocket Field Cards (English)](field-cards/pocket-cards-en.md)
+  * [Pocket Field Cards (हिंदी / Hindi)](translations/hi/pocket-cards.md)
+  * [India RTI Act 2005 Template](templates/india-rti-2005.md)
+  * [One-Page Co-op Charter](templates/coop-charter-template.md)
