@@ -1,9 +1,9 @@
 # Volume 8 — Phase 2 (Years 3–10): Severing Money from Political Power
 
-**The Sovereign Human & Civic Operating Manual — Series III, Volume 8 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series III, Volume 8 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Phase 2 Follows Phase 1:**\
+> **Why Phase 2 Follows Phase 1:**
 > Once Phase 1 restores shared facts and independent investigative journalism, citizens finally have the visibility required to break the financial choke-hold over lawmakers. Phase 2 makes buying a politician, regulator, or procurement officer **legally impossible, financially pointless, and automatically visible in real time**.
 
 > **How to Use This Volume (3-Speed Architecture)**
