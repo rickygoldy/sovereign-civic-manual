@@ -1,9 +1,9 @@
 # Volume 10 — Phase 4 (Years 10–25): Removing Profit from War & Crisis
 
-**The Sovereign Human & Civic Operating Manual — Series III, Volume 10 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series III, Volume 10 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Phase 4 Comes Last in the Rollout:**\
+> **Why Phase 4 Comes Last in the Rollout:**
 > You cannot disarm war profiteering while defense conglomerates fund elections (Phase 2), dominate corporate media (Phase 1), and hold regional employment hostage (Phase 3). Once domestic capture is broken, society can finally re-engineer the ultimate destructive incentive loop: making instability, armed conflict, and manufactured crises a **guaranteed financial loss** rather than a growth strategy.
 
 > **How to Use This Volume (3-Speed Architecture)**
