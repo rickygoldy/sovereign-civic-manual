@@ -1,9 +1,9 @@
 # Volume 5: Cooperative Economics & Shared-Ownership Engineering
 
-**The Sovereign Human & Civic Operating Manual — Series II, Volume 5 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series II, Volume 5 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 5 Matters:**\
+> **Why Volume 5 Matters:**
 > Protesting monopolies changes nothing if your household still has to buy every essential from them tomorrow morning. To reduce dependence on entrenched corporations, ordinary people must build **parallel economic capacity**—buyer's clubs, tool pools, and worker or producer cooperatives. Most community groups fail not because the economics are bad, but because their **governance rules are vague** and one bad actor or unpaid tab destroys trust.
 
 > **How to Use This Volume (3-Speed Architecture)**
