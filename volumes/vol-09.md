@@ -1,9 +1,9 @@
 # Volume 9 — Phase 3 (Years 5–15): Demonopolizing & Localizing the Economy
 
-**The Sovereign Human & Civic Operating Manual — Series III, Volume 9 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series III, Volume 9 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Phase 3 Follows Phase 2:**\
+> **Why Phase 3 Follows Phase 2:**
 > Once Phase 2 severs private wealth from lawmaking, the state can finally enforce structural competition without being blocked by corporate donors. Phase 3 prevents any single firm from becoming "too big to fail," "too big to jail," or strong enough to dictate foreign and domestic policy—while actively redirecting capital toward distributed, locally owned cooperatives and resilient regional infrastructure.
 
 > **How to Use This Volume (3-Speed Architecture)**
