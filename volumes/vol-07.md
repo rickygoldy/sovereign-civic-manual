@@ -1,9 +1,9 @@
 # Volume 7 — Phase 1 (Years 1–5): Rewiring the Information & Attention Layer
 
-**The Sovereign Human & Civic Operating Manual — Series III, Volume 7 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series III, Volume 7 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Phase 1 Comes First in Structural Reform:**\
+> **Why Phase 1 Comes First in Structural Reform:**
 > You cannot pass clean campaign-finance laws, break up monopolies, or stop war profiteering while the public's attention is harvested by outrage algorithms and hidden paid amplification. Phase 1 fixes the **information plumbing** without letting the government decide what is "true": it enforces user choice and transparency on digital platforms while funding independent investigative journalism directly through citizen-controlled vouchers.
 
 > **How to Use This Volume (3-Speed Architecture)**
