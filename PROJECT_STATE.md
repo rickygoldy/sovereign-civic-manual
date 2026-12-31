@@ -27,25 +27,27 @@ Every volume MUST include:
 
 | Stage / Volume | Status | Notes |
 |---|---|---|
-| **Stage 1: GitHub Publishing Engine** | ✅ Complete | `index.html`, `_sidebar.md`, `README.md`, `LICENSE`, `CONTRIBUTING.md`, `PROJECT_STATE.md` ready. |
-| **Vol 1:** Attention, Signal & Incentive Forensics | ⬜ Next Up | Core 5-Gate Protocol & Field Card drafted; needs full book expansion. |
-| **Vol 2:** Personal Sovereignty & Financial Architecture | ⬜ Queued | 4-Tier Triage & Debt Decoder drafted; needs full book expansion. |
-| **Vol 3:** Character Forensics, Boundaries & Life Map | ⬜ Queued | 5 Warning Signs, 4-Level Containment & Birth-to-Death Map drafted. |
-| **Vol 4:** Citizen Auditing & Legal Leverage | ⬜ Queued | 5-Step Audit & RTI/FOIA template drafted. |
-| **Vol 5:** Cooperative Economics & Engineering | ⬜ Queued | 3-Step Ladder & 7 Anti-Hijack Rules drafted. |
-| **Vol 6:** Local Infrastructure & Supply Resilience | ⬜ Queued | Microgrids, food sheds, tool pools, public credit. |
-| **Vol 7:** Phase 1 — Information & Attention Layer | 🟡 Blueprint Ready | Full model statutes & voucher system drafted; needs Pass 2 & 3 + formatting into `volumes/vol-07.md`. |
-| **Vol 8:** Phase 2 — Severing Money from Power | ⬜ Queued | Public election financing, revolving-door bans, open ledgers. |
-| **Vol 9:** Phase 3 — Demonopolize & Localize Economy | ⬜ Queued | 25–30% market-share triggers, co-op tax incentives, local resilience. |
-| **Vol 10:** Phase 4 — Profit Motive from War & Crisis | ⬜ Queued | Utility-capped defense, visible war taxes, universal jurisdiction. |
-| **Vol 11:** Transition Mechanics & Bootstrapping | 🟡 Blueprint Ready | Bootstrapping, shock absorbers, global matrix & red-team checklist drafted. |
-| **Vol 12:** Failure Modes & Historical Post-Mortems | ⬜ Queued | Historical audits + structural patches. |
+| **Stage 1: GitHub Publishing Engine** | ✅ Complete | `index.html`, `_sidebar.md`, `README.md`, `LICENSE`, `CONTRIBUTING.md`, `PROJECT_STATE.md` live. |
+| **Vol 1:** Attention, Signal & Incentive Forensics | ✅ Complete | Published in `volumes/vol-01.md`. |
+| **Vol 2:** Personal Sovereignty & Financial Architecture | ✅ Complete | Published in `volumes/vol-02.md`. |
+| **Vol 3:** Character Forensics, Boundaries & Life Map | ✅ Complete | Published in `volumes/vol-03.md`. |
+| **Vol 4:** Citizen Auditing & Legal Leverage | ✅ Complete | Published in `volumes/vol-04.md`. |
+| **Vol 5:** Cooperative Economics & Engineering | ✅ Complete | Published in `volumes/vol-05.md`. |
+| **Vol 6:** Local Infrastructure & Supply Resilience | ✅ Complete | Published in `volumes/vol-06.md`. |
+| **Vol 7:** Phase 1 — Information & Attention Layer | ✅ Complete | Published in `volumes/vol-07.md`. |
+| **Vol 8:** Phase 2 — Severing Money from Power | ✅ Complete | Published in `volumes/vol-08.md`. |
+| **Vol 9:** Phase 3 — Demonopolize & Localize Economy | ✅ Complete | Published in `volumes/vol-09.md`. |
+| **Vol 10:** Phase 4 — Profit Motive from War & Crisis | ✅ Complete | Published in `volumes/vol-10.md`. |
+| **Vol 11:** Transition Mechanics & Bootstrapping | ✅ Complete | Published in `volumes/vol-11.md`. |
+| **Vol 12:** Failure Modes & Historical Post-Mortems | ✅ Complete | Published in `volumes/vol-12.md`. |
+| **Stage 3: Offline Interactive Toolkit & Pocket Cards** | ✅ Complete | Published in `toolkit.html` (v1.1 with currency selector & first-time guide). |
+| **Stage 4: Global Launch & Publicity Kit** | ✅ Complete | Launch copy, pinned translator issue, and outreach templates ready. |
 
 ---
 
 ## 5. Session Handoff Prompt (Copy-Paste to Resume Anywhere)
 ```text
-We are building "The Sovereign Human & Civic Operating Manual" (12-Volume Open-Source Encyclopedia).
-Read the attached PROJECT_STATE.md above. Maintain the 3-Speed Architecture (Quick Layer, Operating Layer, Deep Layer) and the 3-Pass Quality Gate.
-Resume immediately with the next queued volume: [INSERT VOLUME NUMBER HERE].
+We are maintaining and expanding "The Sovereign Human & Civic Operating Manual" (12-Volume Open-Source Encyclopedia).
+Read the attached PROJECT_STATE.md above. All 12 volumes and toolkit.html are live (v1.0/v1.1).
+Resume immediately with: [INSERT NEXT TASK: e.g., translating Pocket Field Cards, patching a volume, or building a new tool].
 ```
