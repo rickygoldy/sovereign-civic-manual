@@ -1,9 +1,9 @@
 # Volume 12: Failure Modes, Red-Teaming & Historical Post-Mortems
 
-**The Sovereign Human & Civic Operating Manual — Series IV, Volume 12 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series IV, Volume 12 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 12 Closes the 12-Volume Architecture:**\
+> **Why Volume 12 Closes the 12-Volume Architecture:**
 > History is full of noble revolutions, cooperatives, anti-corruption drives, and constitutions that collapsed into the exact tyranny or chaos they were built to replace. Good intentions never survive contact with human greed, laziness, and ambition unless **failure modes are engineered against in advance**. This volume is the permanent stress-test manual that keeps Volumes 1 through 11 honest for decades.
 
 > **How to Use This Volume (3-Speed Architecture)**
