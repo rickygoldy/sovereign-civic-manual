@@ -1,9 +1,9 @@
 # Volume 2: Personal Sovereignty & Financial Architecture
 
-**The Sovereign Human & Civic Operating Manual — Series I, Volume 2 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series I, Volume 2 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 2 Comes Second:**\
+> **Why Volume 2 Comes Second:**
 > People who are broke, over-leveraged, or one emergency away from ruin cannot easily resist manipulation, walk away from abusive employers, or challenge corrupt local systems. Financial solvency is the physical foundation of personal freedom and civic leverage.
 
 > **How to Use This Volume (3-Speed Architecture)**
