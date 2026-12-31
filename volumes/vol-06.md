@@ -1,9 +1,9 @@
 # Volume 6: Local Infrastructure & Supply-Chain Resilience
 
-**The Sovereign Human & Civic Operating Manual — Series II, Volume 6 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series II, Volume 6 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 6 Completes Series II:**\
+> **Why Volume 6 Completes Series II:**
 > Even with sharp personal habits (Series I), local audits (Volume 4), and buyer's clubs (Volume 5), a community remains vulnerable if a single distant corporation, utility failure, or global supply shock can cut off its power, food, water, or credit overnight. Local resilience is the physical buffer that keeps ordinary households calm and independent during crises.
 
 > **How to Use This Volume (3-Speed Architecture)**
