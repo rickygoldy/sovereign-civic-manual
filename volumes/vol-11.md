@@ -1,9 +1,9 @@
 # Volume 11: Transition Mechanics & Bootstrapping Playbook
 
-**The Sovereign Human & Civic Operating Manual — Series IV, Volume 11 (Edition 1.0)**\
+**The Sovereign Human & Civic Operating Manual — Series IV, Volume 11 (Edition 1.0)**
 *License: CC0 1.0 Universal (Public Domain) — Free to copy, translate, print, and distribute.*
 
-> **Why Volume 11 Matters:**\
+> **Why Volume 11 Matters:**
 > Brilliant blueprints fail in the gap between *"here"* and *"there."* If you yank the rug out from under entrenched institutions overnight without transition cushions, capital flight, supply freezes, bureaucratic sabotage, and public panic will turn ordinary people against reform. This volume engineers the **safe bridge** from a captured system to a resilient one.
 
 > **How to Use This Volume (3-Speed Architecture)**
