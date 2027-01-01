@@ -33,7 +33,7 @@
       border-bottom: 4px solid var(--accent);
     }
     header .wrap {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
@@ -59,7 +59,7 @@
       z-index: 10;
     }
     .tabs {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       display: flex;
       overflow-x: auto;
@@ -71,8 +71,8 @@
       border: 1px solid transparent;
       color: var(--muted);
       font-weight: 600;
-      font-size: 0.9rem;
-      padding: 0.55rem 0.95rem;
+      font-size: 0.88rem;
+      padding: 0.55rem 0.9rem;
       border-radius: 8px;
       cursor: pointer;
       white-space: nowrap;
@@ -80,7 +80,7 @@
     }
     .tab-btn:hover { color: var(--primary); background: #eef4f6; }
     .tab-btn.active { background: var(--primary); color: #fff; }
-    main { max-width: 960px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
+    main { max-width: 980px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
     .panel { display: none; }
     .panel.active { display: block; }
     .card {
@@ -102,15 +102,12 @@
       margin-bottom: 1rem;
       font-size: 0.88rem;
     }
-    details.help-box summary {
-      cursor: pointer;
-      font-weight: 700;
-      color: var(--primary-dark);
-    }
+    details.help-box summary { cursor: pointer; font-weight: 700; color: var(--primary-dark); }
     details.help-box ul { margin: 0.5rem 0 0.2rem; padding-left: 1.2rem; }
     details.help-box li { margin-bottom: 0.3rem; }
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0.9rem; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.85rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 0.85rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; }
     label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--text); }
     input[type="text"], input[type="number"], input[type="date"], select, textarea {
       width: 100%;
@@ -173,11 +170,13 @@
       border-radius: 8px;
       padding: 0.85rem;
     }
-    .stat-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; text-transform: uppercase; }
-    .stat-val { font-size: 1.35rem; font-weight: 700; color: var(--primary-dark); margin-top: 0.2rem; }
+    .stat-label { font-size: 0.78rem; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+    .stat-val { font-size: 1.28rem; font-weight: 700; color: var(--primary-dark); margin-top: 0.2rem; }
+    .stat-val.pos { color: var(--accent); }
+    .stat-val.neg { color: var(--danger); }
     table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.9rem; }
-    th, td { text-align: left; padding: 0.6rem 0.55rem; border-bottom: 1px solid var(--border); }
-    th { background: #f1f5f9; font-weight: 600; font-size: 0.83rem; color: var(--muted); text-transform: uppercase; }
+    th, td { text-align: left; padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; font-weight: 600; font-size: 0.8rem; color: var(--muted); text-transform: uppercase; }
     pre.letter-out {
       white-space: pre-wrap;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -206,6 +205,20 @@
     }
     .field-card ol, .field-card ul { margin: 0.35rem 0 0; padding-left: 1.2rem; font-size: 0.88rem; }
     .field-card li { margin-bottom: 0.3rem; }
+    .sig-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border);
+    }
+    .sig-line {
+      border-bottom: 1px solid #475569;
+      height: 2rem;
+      margin-bottom: 0.35rem;
+    }
+    .print-only { display: none; }
     footer {
       text-align: center;
       color: var(--muted);
@@ -216,13 +229,18 @@
     .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
     @media print {
       header, nav, .no-print, footer { display: none !important; }
-      body { background: #fff; }
+      body { background: #fff; color: #000; }
       main { max-width: 100%; margin: 0; padding: 0; }
       .panel { display: none !important; }
-      #panel-cards { display: block !important; }
-      .card { border: none; box-shadow: none; padding: 0; }
+      .panel.active { display: block !important; }
+      .card { border: none; box-shadow: none; padding: 0; margin-bottom: 0.8rem; }
+      .print-only { display: block !important; }
       .field-grid { grid-template-columns: 1fr 1fr; gap: 0.65rem; }
       .field-card { border: 1.5px solid #000; padding: 0.75rem; font-size: 0.82rem; }
+      input, select { border: none !important; padding: 0 !important; background: transparent !important; appearance: none; -webkit-appearance: none; }
+      table { font-size: 0.82rem; }
+      th, td { padding: 0.35rem; border-bottom: 1px solid #999; }
+      .stat-card { border: 1px solid #999; padding: 0.5rem; }
     }
   </style>
 </head>
@@ -234,7 +252,7 @@
       <h1>Sovereign Civic Toolkit</h1>
       <p>Zero-dependency, 100% offline companion to The Sovereign Human &amp; Civic Operating Manual</p>
     </div>
-    <span class="badge">CC0 Public Domain &bull; Offline Ready</span>
+    <span class="badge">v1.2 &bull; CC0 Public Domain &bull; Offline Ready</span>
   </div>
 </header>
 
@@ -243,7 +261,8 @@
     <button class="tab-btn active" onclick="switchTab('decoder', this)">1. Incentive Decoder</button>
     <button class="tab-btn" onclick="switchTab('finance', this)">2. BMMN &amp; Debt Calculator</button>
     <button class="tab-btn" onclick="switchTab('rti', this)">3. Public-Records Generator</button>
-    <button class="tab-btn" onclick="switchTab('cards', this)">4. Printable Pocket Field Cards</button>
+    <button class="tab-btn" onclick="switchTab('cards', this)">4. Pocket Field Cards</button>
+    <button class="tab-btn" onclick="switchTab('ledger', this)">5. Co-op Monthly Ledger</button>
   </div>
 </nav>
 
@@ -341,7 +360,7 @@
             <option value="£">£ (GBP — British Pound)</option>
             <option value="custom">Other (Type Custom Symbol)</option>
           </select>
-          <input type="text" id="cur-custom" value="" maxlength="5" placeholder="e.g., R$, ¥, ₦" style="display:none;margin-top:0.4rem;" oninput="calcBMMN(); calcDebts();">
+          <input type="text" id="cur-custom" value="" maxlength="5" placeholder="e.g., R$, ¥, ₦" style="display:none;margin-top:0.4rem;" oninput="syncCurrency()">
         </div>
         <div>
           <label>Housing (Rent / Essential EMI)</label>
@@ -557,6 +576,104 @@
       </div>
     </div>
   </section>
+
+  <!-- TAB 5: OPEN MONTHLY CO-OP LEDGER -->
+  <section id="panel-ledger" class="panel">
+    <div class="card">
+      <div class="no-print" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.8rem;">
+        <div>
+          <h2 style="margin:0;">Open Monthly Cooperative Ledger (Volume 5 — Rule #4 &amp; #6)</h2>
+          <p class="sub" style="margin:0.2rem 0 0;">Post this 1-page receipted ledger to all members on the 1st of every month. Data saves automatically in your browser (100% offline).</p>
+        </div>
+        <div class="actions" style="margin-top:0;">
+          <button class="btn" onclick="window.print()">Print / Save 1-Page PDF</button>
+          <button class="btn btn-secondary" onclick="exportLedgerCSV()">Download CSV</button>
+        </div>
+      </div>
+
+      <div class="print-only" style="margin-bottom:0.8rem;border-bottom:2px solid #000;padding-bottom:0.4rem;">
+        <h2 style="margin:0;">Open Monthly Cooperative Ledger</h2>
+        <div style="font-size:0.85rem;">Rule #4 (Open Monthly Ledger) &amp; Rule #6 (Mandatory Reserve Fund) — Sovereign Civic Manual</div>
+      </div>
+
+      <div class="grid-4">
+        <div>
+          <label>Cooperative / Buyer's Club Name</label>
+          <input type="text" id="ldg-name" value="Ward 4 Bulk Buyer's Club" oninput="calcLedger()">
+        </div>
+        <div>
+          <label>Reporting Month / Period</label>
+          <input type="text" id="ldg-period" value="January 2027" oninput="calcLedger()">
+        </div>
+        <div>
+          <label>Opening Balance (<span class="cur-lbl">$</span>)</label>
+          <input type="number" id="ldg-open" value="500" step="0.01" oninput="calcLedger()">
+        </div>
+        <div>
+          <label>Mandatory Reserve % (5%–10%)</label>
+          <input type="number" id="ldg-res-pct" value="10" min="0" max="100" step="1" oninput="calcLedger()">
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-top:1rem;">
+        <div class="stat-card">
+          <div class="stat-label">Total Inflows</div>
+          <div class="stat-val pos" id="ldg-in">$0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Total Expenses</div>
+          <div class="stat-val neg" id="ldg-out">$0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Reserve Allocation (<span id="ldg-res-lbl">10</span>%)</div>
+          <div class="stat-val" id="ldg-res">$0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Closing Balance</div>
+          <div class="stat-val" id="ldg-close">$500</div>
+        </div>
+      </div>
+
+      <div id="ldg-surplus-note" class="result-box safe" style="margin-top:0.85rem;"></div>
+
+      <h3>Itemized Transactions (Attach Physical/Digital Receipts by Ref #)</h3>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:130px;">Date</th>
+              <th>Description</th>
+              <th style="width:110px;">Receipt / Ref #</th>
+              <th style="width:120px;">Type</th>
+              <th style="width:120px;">Amount (<span class="cur-lbl">$</span>)</th>
+              <th class="no-print" style="width:80px;"></th>
+            </tr>
+          </thead>
+          <tbody id="ldg-rows"></tbody>
+        </table>
+      </div>
+
+      <div class="actions no-print">
+        <button class="btn btn-secondary" onclick="addLedgerRow()">+ Add Transaction</button>
+        <button class="btn btn-danger" onclick="resetLedger()">Reset Sample Data</button>
+      </div>
+
+      <div class="sig-grid">
+        <div>
+          <label class="no-print">Treasurer Name (Signature 1)</label>
+          <input type="text" id="ldg-sig1" value="" placeholder="Treasurer Full Name" oninput="saveLedger()">
+          <div class="sig-line"></div>
+          <div style="font-size:0.82rem;color:var(--muted);"><strong>Treasurer Signature &amp; Date</strong> (Rule #2: Two-Signature Treasury)</div>
+        </div>
+        <div>
+          <label class="no-print">Rotating Verifier Name (Signature 2)</label>
+          <input type="text" id="ldg-sig2" value="" placeholder="Rotating Verifier Full Name" oninput="saveLedger()">
+          <div class="sig-line"></div>
+          <div style="font-size:0.82rem;color:var(--muted);"><strong>Rotating Verifier Signature &amp; Date</strong> (Independent Receipt Audit)</div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -610,9 +727,13 @@
     document.querySelectorAll('.cur-lbl').forEach(el => el.textContent = c);
     calcBMMN();
     calcDebts();
+    calcLedger();
   }
   function fmt(n) {
     return getCurrency() + Math.round(n).toLocaleString();
+  }
+  function fmtDec(n) {
+    return getCurrency() + Number(n).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
   function calcBMMN() {
     const ids = ['exp-housing', 'exp-food', 'exp-util', 'exp-trans', 'exp-health'];
@@ -766,7 +887,140 @@
     a.click();
   }
 
+  // --- 5. OPEN MONTHLY CO-OP LEDGER ---
+  const defaultLedger = [
+    { date: '2027-01-02', desc: 'Upfront member contributions (10 members)', ref: 'REC-001', type: 'in', amt: 1500 },
+    { date: '2027-01-05', desc: 'Wholesale staple grain & oil order', ref: 'INV-442', type: 'out', amt: 1220 },
+    { date: '2027-01-06', desc: 'Local transport & storage bags', ref: 'INV-449', type: 'out', amt: 80 }
+  ];
+  let ledgerRows = [];
+
+  function loadLedger() {
+    try {
+      const saved = JSON.parse(localStorage.getItem('scm_coop_ledger_v1'));
+      if (saved && Array.isArray(saved.rows)) {
+        document.getElementById('ldg-name').value = saved.name || "Ward 4 Bulk Buyer's Club";
+        document.getElementById('ldg-period').value = saved.period || 'January 2027';
+        document.getElementById('ldg-open').value = saved.open ?? 500;
+        document.getElementById('ldg-res-pct').value = saved.resPct ?? 10;
+        document.getElementById('ldg-sig1').value = saved.sig1 || '';
+        document.getElementById('ldg-sig2').value = saved.sig2 || '';
+        ledgerRows = saved.rows;
+        return;
+      }
+    } catch (e) {}
+    ledgerRows = defaultLedger.map(r => ({ ...r }));
+  }
+
+  function saveLedger() {
+    try {
+      localStorage.setItem('scm_coop_ledger_v1', JSON.stringify({
+        name: document.getElementById('ldg-name').value,
+        period: document.getElementById('ldg-period').value,
+        open: Number(document.getElementById('ldg-open').value) || 0,
+        resPct: Number(document.getElementById('ldg-res-pct').value) || 0,
+        sig1: document.getElementById('ldg-sig1').value,
+        sig2: document.getElementById('ldg-sig2').value,
+        rows: ledgerRows
+      }));
+    } catch (e) {}
+  }
+
+  function renderLedger() {
+    const tbody = document.getElementById('ldg-rows');
+    tbody.innerHTML = '';
+    ledgerRows.forEach((r, idx) => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td><input type="date" value="${r.date}" oninput="ledgerRows[${idx}].date=this.value;saveLedger()"></td>
+        <td><input type="text" value="${r.desc}" oninput="ledgerRows[${idx}].desc=this.value;saveLedger()"></td>
+        <td><input type="text" value="${r.ref}" placeholder="REC-01" oninput="ledgerRows[${idx}].ref=this.value;saveLedger()"></td>
+        <td>
+          <select onchange="ledgerRows[${idx}].type=this.value;calcLedger()">
+            <option value="in" ${r.type === 'in' ? 'selected' : ''}>+ Inflow</option>
+            <option value="out" ${r.type === 'out' ? 'selected' : ''}>- Expense</option>
+          </select>
+        </td>
+        <td><input type="number" min="0" step="0.01" value="${r.amt}" oninput="ledgerRows[${idx}].amt=Math.max(0,Number(this.value)||0);calcLedger()"></td>
+        <td class="no-print"><button class="btn btn-danger" onclick="removeLedgerRow(${idx})">Remove</button></td>
+      `;
+      tbody.appendChild(tr);
+    });
+  }
+
+  function addLedgerRow() {
+    const today = new Date().toISOString().split('T')[0];
+    ledgerRows.push({ date: today, desc: '', ref: '', type: 'out', amt: 0 });
+    renderLedger();
+    calcLedger();
+  }
+
+  function removeLedgerRow(idx) {
+    ledgerRows.splice(idx, 1);
+    renderLedger();
+    calcLedger();
+  }
+
+  function resetLedger() {
+    ledgerRows = defaultLedger.map(r => ({ ...r }));
+    document.getElementById('ldg-open').value = 500;
+    document.getElementById('ldg-res-pct').value = 10;
+    renderLedger();
+    calcLedger();
+  }
+
+  function calcLedger() {
+    const openBal = Number(document.getElementById('ldg-open').value) || 0;
+    const resPct = Math.min(100, Math.max(0, Number(document.getElementById('ldg-res-pct').value) || 0));
+    let totalIn = 0, totalOut = 0;
+    ledgerRows.forEach(r => {
+      if (r.type === 'in') totalIn += Number(r.amt) || 0;
+      else totalOut += Number(r.amt) || 0;
+    });
+    const netSurplus = totalIn - totalOut;
+    const reserveAlloc = netSurplus > 0 ? netSurplus * (resPct / 100) : 0;
+    const distributable = netSurplus > 0 ? netSurplus - reserveAlloc : 0;
+    const closeBal = openBal + netSurplus;
+
+    document.getElementById('ldg-res-lbl').textContent = resPct;
+    document.getElementById('ldg-in').textContent = fmtDec(totalIn);
+    document.getElementById('ldg-out').textContent = fmtDec(totalOut);
+    document.getElementById('ldg-res').textContent = fmtDec(reserveAlloc);
+    document.getElementById('ldg-close').textContent = fmtDec(closeBal);
+
+    const box = document.getElementById('ldg-surplus-note');
+    if (netSurplus > 0) {
+      box.className = 'result-box safe';
+      box.innerHTML = `<strong>Monthly Net Surplus: ${fmtDec(netSurplus)}</strong> &bull; Mandatory Reserve (${resPct}%): <strong>${fmtDec(reserveAlloc)}</strong> &bull; Distributable to Members / Reinvestment: <strong>${fmtDec(distributable)}</strong>`;
+    } else if (netSurplus === 0) {
+      box.className = 'result-box';
+      box.innerHTML = `<strong>Break-Even Month (${fmtDec(0)})</strong> &bull; Closing Balance remains <strong>${fmtDec(closeBal)}</strong>.`;
+    } else {
+      box.className = 'result-box warn';
+      box.innerHTML = `<strong>Monthly Net Deficit: ${fmtDec(netSurplus)}</strong> &bull; Covered from Opening Balance/Reserves. Closing Balance: <strong>${fmtDec(closeBal)}</strong>.`;
+    }
+    saveLedger();
+  }
+
+  function exportLedgerCSV() {
+    const name = document.getElementById('ldg-name').value.replace(/,/g, ' ');
+    const period = document.getElementById('ldg-period').value.replace(/,/g, ' ');
+    let csv = `Cooperative,${name}\nPeriod,${period}\nOpening Balance,${document.getElementById('ldg-open').value}\nReserve %,${document.getElementById('ldg-res-pct').value}%\n\nDate,Description,Receipt Ref,Type,Amount\n`;
+    ledgerRows.forEach(r => {
+      const desc = (r.desc || '').replace(/"/g, '""');
+      const ref = (r.ref || '').replace(/"/g, '""');
+      csv += `${r.date},"${desc}","${ref}",${r.type === 'in' ? 'Inflow' : 'Expense'},${r.amt}\n`;
+    });
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `coop-ledger-${period.toLowerCase().replace(/\s+/g, '-') || 'monthly'}.csv`;
+    a.click();
+  }
+
   // Initialize
+  loadLedger();
+  renderLedger();
   syncCurrency();
   renderDebts();
   calcDebts();
